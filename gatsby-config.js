@@ -49,6 +49,22 @@ module.exports = {
       },
     },
     {
+      resolve: `gatsby-plugin-react-i18next`,
+      options: {
+        localeJsonSourceName: `locale`,
+        languages: [`pl`, `en`, 'de', `fi`],
+        defaultLanguage: `pl`,
+        siteUrl: `http://localhost:8000/`,
+        i18nextOptions: {
+          interpolation: {
+            escapeValue: false 
+          },
+          keySeparator: false,
+          nsSeparator: false
+        },    
+      }
+    },  
+    {
       resolve: `gatsby-plugin-manifest`,
       options: {
         name: `Pentoda`,
