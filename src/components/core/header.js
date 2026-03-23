@@ -1,9 +1,10 @@
-import { Link } from "gatsby";
 import React, { useState } from "react";
 import { toggleTheme } from "../../utils/toggleTheme.js";
+import { Trans, Link, useI18next } from "gatsby-plugin-react-i18next";
 
 function Header() {
   const [isExpanded, toggleExpansion] = useState(false);
+  const {languages, originalPath} = useI18next();
 
   return (
     <header className="bg-white dark:bg-black shadow-lg">
@@ -44,7 +45,7 @@ function Header() {
             <rect height="8" transform="matrix(-0.7071, -0.7071, -0.7071, 0.7071, 18, 27)" width="1"/>
           </svg>
           <span className="font-bold text-xl tracking-tight pl-3">
-            Pentoda
+            Pentoda Lang
           </span>
         </Link>
 
@@ -71,15 +72,15 @@ function Header() {
           {[
             {
               route: `/`,
-              title: `Home`,
+              title: `MenuLinkHome`,
             },
             {
               route: `/category`,
-              title: `Eksponaty`,
+              title: `MenuLinkExhibits`,
             },
             {
               route: `/about`,
-              title: `O nas`,
+              title: `MenuLinkAbout`,
             },
           ].map((link) => (
             <Link
@@ -87,7 +88,7 @@ function Header() {
               key={link.title}
               to={link.route}
             >
-              {link.title}
+              <Trans>{link.title}</Trans>
             </Link>
           ))}
 
@@ -114,6 +115,13 @@ function Header() {
               />
             </svg>
           </button>
+
+          {languages.map((lng) => (
+            <Link className="ml-2" key={lng} to={originalPath} language={lng}>
+              {lng}
+            </Link>
+          ))}
+
         </nav>
       </div>
     </header>

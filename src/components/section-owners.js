@@ -1,6 +1,6 @@
 import React from "react"
-
-import { StaticImage } from "gatsby-plugin-image";
+import { StaticImage } from "gatsby-plugin-image"
+import { Trans } from "gatsby-plugin-react-i18next"
 
 const SectionOwners = () => {
   return (
@@ -20,17 +20,13 @@ const SectionOwners = () => {
           <span className="hidden lg:absolute lg:inset-y-0 lg:-start-16 lg:block lg:w-16 lg:bg-gray-100 dark:bg-black"></span>
 
           <div className="p-8 sm:p-16 lg:p-24">
-            <h1 className="text-6xl text-gray-700 dark:text-gray-400 font-bold">Pentoda</h1>
+            <h1 className="text-6xl text-gray-700 dark:text-gray-400 font-bold"><Trans>OwnersTitle</Trans></h1>
             <h2 className="text-2xl font-bold text-orange-400">
-              radiotechnika z dawnych lat
+              <Trans>OwnersSubtitle</Trans>
             </h2>
 
             <p className="mt-6 leading-6 text-gray-500">
-              Jesteśmy stowarzyszeniem z siedzibą w Łodzi. Nasza organizacja
-              stawia sobie za cel nie tylko gromadzenie i renowację zabytkowych
-              radioodbiorników oraz innego sprzętu radiotechnicznego, ale także
-              dokumentowanie ich historii oraz popularyzację wiedzy na temat
-              technologii radiowej z ubiegłych dekad.
+              <Trans>OwnersText</Trans>
             </p>
 
 

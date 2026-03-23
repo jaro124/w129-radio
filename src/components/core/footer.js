@@ -1,20 +1,20 @@
 import * as React from "react";
-import { Link } from "gatsby";
+import { Trans, Link } from "gatsby-plugin-react-i18next";
 
 const Footer = ({ siteTitle }) => (
   <footer>
     <div className="flex flex-wrap bg-white dark:bg-black text-black dark:text-gray-400">
       <div className="w-full md:w-1/3 p-4">
-        <p className="text-xs pb-2">Kontakt:</p>
+        <p className="text-xs pb-2"><Trans>FooterContact</Trans></p>
         <p>
-          <span className="text-orange-400 font-bold">Pentoda</span> -
-          radiotechnika z dawnych lat{" "}
+          <span className="text-orange-400 font-bold"><Trans>SiteTitle</Trans></span> - {" "}
+          <Trans>SiteSubtitle</Trans>
         </p>
-        <p>Adres: Łódź</p>
-        <p>E-mail: radio@pentoda.pl</p>
+        <p><Trans>FooterAddress</Trans>: Łódź</p>
+        <p><Trans>FooterEmail</Trans>: radio@pentoda.pl</p>
       </div>
       <div className="w-full md:w-1/3 bg-white dark:bg-black text-black dark:text-gray-400 p-4">
-        <p className="text-xs pb-4">Social:</p>
+        <p className="text-xs pb-4"><Trans>FooterSocial</Trans></p>
         <div className="flex flex-wrap">
           <a href="https://www.facebook.com/pentoda.radio">
             <svg
@@ -97,20 +97,20 @@ const Footer = ({ siteTitle }) => (
         </div>
       </div>
       <div className="w-full md:w-1/3 bg-white dark:bg-black text-black dark:text-gray-400 p-4">
-        <p className="text-xs md:pb-2">Linki:</p>
+        <p className="text-xs md:pb-2"><Trans>FooterLinks</Trans></p>
         <nav className="md:block md:items-center w-full md:w-auto">
           {[
             {
               route: `/`,
-              title: `Home`,
+              title: `MenuLinkHome`,
             },
             {
               route: `/category`,
-              title: `Eksponaty`,
+              title: `MenuLinkExhibits`,
             },
             {
               route: `/about`,
-              title: `O nas`,
+              title: `MenuLinkAbout`,
             },
           ].map((link) => (
             <Link
@@ -118,7 +118,7 @@ const Footer = ({ siteTitle }) => (
               key={link.title}
               to={link.route}
             >
-              {link.title}
+              <Trans>{link.title}</Trans>
             </Link>
           ))}
         </nav>

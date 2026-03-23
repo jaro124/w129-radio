@@ -1,6 +1,7 @@
 import React from "react"
 import { Link } from "gatsby"
 import { GatsbyImage } from "gatsby-plugin-image"
+import { Trans } from "gatsby-plugin-react-i18next";
 
 const CardCategory = ({ category }) => {
   return (
@@ -13,13 +14,13 @@ const CardCategory = ({ category }) => {
                 </div>
                 <div className="p-4">
                   <h2 className="text-2xl font-bold text-slate-500 dark:text-slate-200">
-                    {category.title}
+                     <Trans>{category.title}</Trans>
                   </h2>
                   <h3 className="text-orange-500 font-semibold">
-                  {category.subTitle}
+                  <Trans>{category.subTitle}</Trans>
                   </h3>
                   <p className="font-sans text-sm mt-2 text-slate-500 dark:text-slate-300">
-                  {category.description}
+                  <Trans>{category.description}</Trans>
                   </p>
                   <div className="bg-transparent pt-2 mr-2 flex justify-end justify-items-end flex-wrap">
                     <div className="ml-2">

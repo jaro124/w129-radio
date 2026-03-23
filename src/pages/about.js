@@ -1,4 +1,5 @@
 import * as React from "react"
+import {graphql} from 'gatsby'
 import Layout from "../components/core/layout"
 import Seo from "../components/core/seo"
 import SectionOwners from "../components/section-owners"
@@ -37,3 +38,17 @@ export const Head = () => (
     pathname="/about"
   />
 );
+
+export const query = graphql`
+  query($language: String!) {
+    locales: allLocale(filter: {ns: {in: ["translation", "about"]},language: {eq: $language}}) {
+      edges {
+        node {
+          ns
+          data
+          language
+        }
+      }
+    }
+  }
+`;

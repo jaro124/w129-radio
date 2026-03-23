@@ -1,4 +1,5 @@
 import * as React from "react"
+import {graphql} from 'gatsby';
 import Layout from "../components/core/layout"
 import SectionHero from "../components/section-hero"
 import SectionRadio from "../components/section-radio"
@@ -26,3 +27,17 @@ export const Head = () => (
     keywords={["Pentoda", "Stowarzyszenie", "Eksponaty", "Odbiorniki radiowe", "Lampy"]}
   />
 );
+
+export const query = graphql`
+  query($language: String!) {
+    locales: allLocale(filter: {ns: {in: ["translation", "index"]},language: {eq: $language}}) {
+      edges {
+        node {
+          ns
+          data
+          language
+        }
+      }
+    }
+  }
+`;
