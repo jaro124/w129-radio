@@ -1,11 +1,12 @@
 import * as React from "react"
-import {graphql} from 'gatsby'
-import Layout from "../components/core/layout"
-import Seo from "../components/core/seo"
-import SectionOwners from "../components/section-owners"
-import SectionActions from "../components/section-actions"
-import SectionHistory from "../components/section-history"
-import SectionStatute from "../components/section-statute"
+import {graphql} from "gatsby";
+import Layout from "../components/core/layout";
+import Seo from "../components/core/seo";
+import SectionOwners from "../components/section-owners";
+import SectionActions from "../components/section-actions";
+import SectionHistory from "../components/section-history";
+import SectionStatute from "../components/section-statute";
+import { Trans } from "gatsby-plugin-react-i18next";
 
 const AboutPage = () => {
   return (
@@ -17,7 +18,7 @@ const AboutPage = () => {
         <div className="flex justify-center my-6">
         <div>
           <h1 className="text-3xl font-semibold text-gray-800 uppercase underline decoration-orange-400 lg:text-3xl dark:text-white">
-            Historia
+            <Trans>HistoryTitle</Trans>
           </h1>
         </div>
         </div>

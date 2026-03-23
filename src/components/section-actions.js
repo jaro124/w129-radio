@@ -5,6 +5,7 @@ import { BookOpenIcon } from "@heroicons/react/24/solid";
 import { BellIcon } from "@heroicons/react/24/solid";
 import { LightBulbIcon } from "@heroicons/react/24/solid";
 import { UsersIcon } from "@heroicons/react/24/solid";
+import { Trans } from "gatsby-plugin-react-i18next";
 
 const SectionActions = () => {
   return (
@@ -12,7 +13,7 @@ const SectionActions = () => {
       <div className="flex justify-center my-6">
         <div>
           <h1 className="text-3xl font-semibold text-gray-800 uppercase underline decoration-orange-400 lg:text-3xl dark:text-white">
-            Czym się zajmujemy
+            <Trans>ActionsTitle</Trans>
           </h1>
         </div>
       </div>
@@ -26,9 +27,9 @@ const SectionActions = () => {
               <ArchiveBoxArrowDownIcon className="size-10 text-orange-400" />
               </div>
               <h1 className="text-3xl font-bold text-primary m-2">
-                Gromadzimy
+                <Trans>ActionsTitle1</Trans>
               </h1>
-              <div className="text-black dark:text-gray-400">kolekcję unikatowych i cennych radioodbiorników lampowych oraz innego sprzętu radiotechnicznego, które stanowią świadectwo rozwoju techniki radiowej.</div>
+              <div className="text-black dark:text-gray-400"><Trans>ActionsText1</Trans></div>
             </div>
           </div>
           <div
@@ -39,9 +40,9 @@ const SectionActions = () => {
             <WrenchScrewdriverIcon className="size-10 text-orange-400" />
             </div>
               <h1 className="text-3xl font-bold text-primary m-2">
-                Renowujemy
+                <Trans>ActionsTitle2</Trans>
               </h1>
-              <div className="text-black dark:text-gray-400">stare urządzenia, przywracając im dawną świetność, dbając o zachowanie oryginalnych elementów i technologii.</div>
+              <div className="text-black dark:text-gray-400"><Trans>ActionsText2</Trans></div>
             </div>
           </div>
           <div
@@ -52,9 +53,9 @@ const SectionActions = () => {
             <BookOpenIcon className="size-10 text-orange-400" />
             </div>
               <h1 className="text-3xl font-bold text-primary m-2">
-                Dokumentujemy
+                <Trans>ActionsTitle3</Trans>
               </h1>
-              <div className="text-black dark:text-gray-400">historię poszczególnych egzemplarzy oraz ich twórców, tworząc bogatą bazę wiedzy na temat technologii radiotechnicznej.</div>
+              <div className="text-black dark:text-gray-400"><Trans>ActionsText3</Trans></div>
             </div>
           </div>
           <div
@@ -65,9 +66,9 @@ const SectionActions = () => {
             <BellIcon className="size-10 text-orange-400" />
             </div>
               <h1 className="text-3xl font-bold text-primary m-2">
-                Propagujemy
+                <Trans>ActionsTitle4</Trans>
               </h1>
-              <div className="text-black dark:text-gray-400">ochronę zabytków i zachęcamy do troski o dziedzictwo kulturowe.</div>
+              <div className="text-black dark:text-gray-400"><Trans>ActionsText4</Trans></div>
             </div>
           </div>
           <div
@@ -78,9 +79,9 @@ const SectionActions = () => {
             <LightBulbIcon className="size-10 text-orange-400" />
             </div>
               <h1 className="text-3xl font-bold text-primary m-2">
-                Podnosimy
+                <Trans>ActionsTitle5</Trans>
               </h1>
-              <div className="text-black dark:text-gray-400">świadomość społeczną na temat znaczenia i historii urządzeń lampowych.</div>
+              <div className="text-black dark:text-gray-400"><Trans>ActionsText5</Trans></div>
             </div>
           </div>
           <div
@@ -91,9 +92,9 @@ const SectionActions = () => {
             <UsersIcon className="size-10 text-orange-400" />
             </div>
               <h1 className="text-3xl font-bold text-primary m-2">
-                Wspieramy
+                <Trans>ActionsTitle6</Trans>
               </h1>
-              <div className="text-black dark:text-gray-400">miłośników radiotechniki, oferując doradztwo w zakresie konserwacji oraz naprawy sprzętu radiowego.</div>
+              <div className="text-black dark:text-gray-400"><Trans>ActionsText6</Trans></div>
             </div>
           </div>
       </div>

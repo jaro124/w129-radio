@@ -1,5 +1,6 @@
-import React from "react"
-import { StaticImage } from "gatsby-plugin-image"
+import React from "react";
+import { StaticImage } from "gatsby-plugin-image";
+import { Trans } from "gatsby-plugin-react-i18next";
 
 const SectionHistory = () => {
   return (
@@ -15,13 +16,13 @@ const SectionHistory = () => {
           </div>
           <div class="w-full md:w-2/3 md:ml-8">
             <h1 className="text-2xl font-medium text-black dark:text-gray-400 mt-8 md:mt-0 mb-2">
-              Henryk Banach
+              <Trans>HistoryTitle1</Trans>
             </h1>
             <h2 className="font-medium text-sm text-orange-500 mb-4 uppercase tracking-wide">
               Początki XX wieku
             </h2>
             <p className="text-primary">
-              Nasza organizacja czerpie swoje korzenie z pasji i miłości do radia, które sięgają aż do początków XX wieku. Historia naszej działalności zaczyna się od Henryka Banacha, urodzonego w 1906 roku. Był on miłośnikiem radia od samego początku jego istnienia. Nie wiemy, czy posiadał odbiornik radiowy w momencie uruchomienia pierwszej stacji na terenie Polski (18.04.1926r. w Warszawie), ale na pewno już z chwilą rozpoczęcia działalności rozgłośni Polskiego Radia w Łodzi (02.02.1930r.) dysponował takowym. Do 1939r. i zajęcia Łodzi przez Niemców posiadał kilka odbiorników w tym Elektrita model (?) i Philipsa (?). Z chwilą zajęcia Łodzi przez Niemców wyszedł zakaz posiadania radioodbiorników, a wszyscy Polacy zostali zobowiązani do ich oddania. Mimo tego zarządzenia Henryk nie zrezygnował ze słuchania radia. Posiadał odbiornik amatorskiej konstrukcji, ukryty w nodze stołu, antenę natomiast maskował karnisz od firanki. Niestety, został zadenuncjowany przez życzliwego sąsiada (Polaka). Przed więzieniem, a może i obozem, uratował go Niemiec (znajomy sprzed wojny), który powiadomił go o planowanej rewizji. Po wojnie Henryka wrócił do swojej pasji. W wczesnych latach powojennych sam budował radia, niestety nie zachował się żaden jego produkt. Jedyną pamiątką z tych lat jest skrzynka z założoną kratką pod głośnik. Jest to pozostałość po niedokończonym projekcie zbudowania radia przenośnego.
+              <Trans>HistoryText1</Trans>
             </p>
           </div>
         </div>
@@ -35,13 +36,13 @@ const SectionHistory = () => {
           </div>
           <div class="w-full md:w-2/3 md:ml-8">
             <h1 className="text-2xl font-medium text-black dark:text-gray-400 mt-8 md:mt-0 mb-2">
-              Waldemar Banach
+              <Trans>HistoryTitle2</Trans>
             </h1>
             <h2 className="font-medium text-sm text-orange-500 mb-4 uppercase tracking-wide">
-            Okres po zakończeniu II Wojny Światowej
+              <Trans>HistorySubtitle2</Trans>
             </h2>
             <p className="text-primary">
-          Jego syn, Waldemar Banach, urodzony w 1935 roku, z oczywistych względów radiem zainteresował się dopiero po II WS. Zawsze starał się posiadać jak najnowszy, najlepszy odbiornik. W czasie jego życia nastąpiło wiele zmian dotyczących technologii radiowej: odeszły w zapomnienie lampy radiowe, pojawił się zakres UKF, rozpoczęto nadawanie audycji w stereo. Niestety, nie doczekał chwili rozpoczęcia nadawania radia cyfrowego DAB (zmarł w 2002r.). Te szybko zachodzące zmiany spowodowały chęć zachowania dawniejszej techniki. Kolekcja Waldemara przeżywała różne etapy, to rozrastała się, to znowu kurczyła. Ogólnie przewinęło się przez nią około 100 odbiorników.
+              <Trans>HistoryText2</Trans>
           </p>
           </div>
         </div>
@@ -55,13 +56,13 @@ const SectionHistory = () => {
           </div>
           <div class="w-full md:w-2/3 md:ml-8">
             <h1 className="text-2xl font-medium text-black dark:text-gray-400 mt-8 md:mt-0 mb-2">
-              Zbigniew Banach
+              <Trans>HistoryTitle3</Trans>
             </h1>
             <h2 className="font-medium text-sm text-orange-500 mb-4 uppercase tracking-wide">
-            Koniec XX wieku
+              <Trans>HistorySubtitle3</Trans>
             </h2>
             <p className="text-primary">
-          Jego syn Zbigniew Banach, urodzony w 1964 roku, kontynuował tę rodzinną tradycję. Wraz z Waldemarem kolekcjonowali radioodbiorniki, ale także poddawali renowacji zniszczone egzemplarze. Po śmierci Waldemara Banacha, Zbigniew samodzielnie zajmował się radiami. Udało mu się również przekazać zamiłowanie do radiotechniki oraz fascynację nimi swojemu synowi. 
+              <Trans>HistoryText3</Trans>
           </p>
           </div>
         </div>
@@ -75,13 +76,13 @@ const SectionHistory = () => {
           </div>
           <div class="w-full md:w-2/3 md:ml-8">
             <h1 className="text-2xl font-medium text-black dark:text-gray-400 mt-8 md:mt-0 mb-2">
-              Paweł Banach
+              <Trans>HistoryTitle4</Trans>
             </h1>
             <h2 className="font-medium text-sm text-orange-500 mb-4 uppercase tracking-wide">
-            Początki XXI wieku
+              <Trans>HistorySubtitle4</Trans>
             </h2>
             <p className="text-primary">
-          Paweł Banach (obecny przedstawiciel naszej organizacji), urodzony w 1999 roku, kontynuuje kolekcjonowanie lampowych odbiorników radiowych wraz z innymi członkami stowarzyszenia rozpoczęte przez jego przodków. Skupia się na rozszerzaniu kolekcji o nowe eksponaty. Dodatkowo, zajmuje się budowaniem i konstruowaniem własnych odbiorników lampowych. Aktywnie działa na pasmach amatorskich (pod znakiem SP7PAB).
+          <Trans>HistoryText4</Trans>
           </p>
           </div>
         </div>

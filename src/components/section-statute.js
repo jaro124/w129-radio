@@ -1,4 +1,5 @@
 import React from "react";
+import { Trans } from "gatsby-plugin-react-i18next";
 
 const SectionStatute = () => {
   return (
@@ -6,7 +7,7 @@ const SectionStatute = () => {
       <div className="flex justify-center my-6">
         <div>
           <h1 className="text-3xl font-semibold text-gray-800 uppercase underline decoration-orange-400 lg:text-3xl dark:text-white">
-            Regulamin
+            <Trans>StatuteTitle</Trans>
           </h1>
         </div>
       </div>
@@ -14,12 +15,7 @@ const SectionStatute = () => {
         <div class="flex flex-col items-center justify-center">
           <div>
             <p>
-              Zapraszamy wszystkich miłośników radia do zapoznania się z naszym
-              regulaminem! Dzięki niemu dowiesz się, jak działa nasze
-              stowarzyszenie, jakie są Twoje prawa i obowiązki oraz jak możesz w
-              pełni korzystać z członkostwa. Przeczytaj regulamin, aby lepiej
-              zrozumieć nasze zasady i dołącz do społeczności pasjonatów, którzy
-              dzielą się swoją miłością do radia.
+              <Trans>StatuteText</Trans>
             </p>
           </div>
           <div className="mt-4">
@@ -28,7 +24,7 @@ const SectionStatute = () => {
               className="no-underline font-medium text-black dark:text-gray-400 border-b-2 border-transparent hover:border-orange-400"
               download
             >
-              Pobierz regulamin (PDF)
+              <Trans>StatuteLink</Trans> (PDF)
             </a>
           </div>
         </div>
